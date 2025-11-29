@@ -1,0 +1,11 @@
+version: '3.8'
+services:
+  backend:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./uploads:/usr/src/app/uploads
+      - ./converted:/usr/src/app/converted
+    environment:
+      - NODE_ENV=production
